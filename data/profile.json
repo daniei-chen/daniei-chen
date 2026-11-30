@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T11:59:41Z",
+  "generated_at": "2026-11-30T13:46:42Z",
   "user": {
     "login": "daniei-chen",
     "avatar": "https://avatars.githubusercontent.com/u/328942951?v=4",
@@ -9,31 +9,6 @@
     "created_at": "2026-09-14T04:23:32Z"
   },
   "repos": [
-    {
-      "name": "zhihui-gateway",
-      "desc": "面向 WorkBuddy的 AI 网关与管理平台，提供统一入口、平台路由、API 密钥管理、用量统计与运行监控。",
-      "lang": "Python",
-      "stars": 6,
-      "forks": 1,
-      "license": "NOASSERTION",
-      "url": "https://github.com/daniei-chen/zhihui-gateway",
-      "topics": [],
-      "pushed_at": "2026-11-29T11:56:53Z",
-      "langs": {
-        "Python": 11107341,
-        "TypeScript": 1620653,
-        "JavaScript": 1319413,
-        "HTML": 333038,
-        "CSS": 205679,
-        "Shell": 193006,
-        "PowerShell": 151076,
-        "C#": 115011,
-        "Dockerfile": 8259,
-        "Batchfile": 5154
-      },
-      "fork": false,
-      "empty": false
-    },
     {
       "name": "Little-Whale",
       "desc": "视频下载去水印",
@@ -54,12 +29,43 @@
         "video-downloader",
         "xiaohongshu"
       ],
-      "pushed_at": "2026-11-15T12:42:39Z",
+      "pushed_at": "2026-11-29T22:39:23Z",
       "langs": {
         "Dart": 659581,
+        "Python": 88765,
         "Java": 43310,
         "Kotlin": 36791,
-        "PowerShell": 11913
+        "CSS": 20501,
+        "JavaScript": 12009,
+        "PowerShell": 11913,
+        "HTML": 11161,
+        "Shell": 2530,
+        "Dockerfile": 1064
+      },
+      "fork": false,
+      "empty": false
+    },
+    {
+      "name": "zhihui-gateway",
+      "desc": "面向 WorkBuddy的 AI 网关与管理平台，提供统一入口、平台路由、API 密钥管理、用量统计与运行监控。",
+      "lang": "Python",
+      "stars": 6,
+      "forks": 1,
+      "license": "NOASSERTION",
+      "url": "https://github.com/daniei-chen/zhihui-gateway",
+      "topics": [],
+      "pushed_at": "2026-11-29T13:29:37Z",
+      "langs": {
+        "Python": 11109586,
+        "TypeScript": 1620653,
+        "JavaScript": 1319413,
+        "HTML": 333038,
+        "CSS": 205679,
+        "Shell": 193006,
+        "PowerShell": 151076,
+        "C#": 115011,
+        "Dockerfile": 8259,
+        "Batchfile": 5154
       },
       "fork": false,
       "empty": false
@@ -119,7 +125,7 @@
       "license": "LGPL-3.0",
       "url": "https://github.com/daniei-chen/zhijing-gateway",
       "topics": [],
-      "pushed_at": "2026-11-29T11:57:13Z",
+      "pushed_at": "2026-11-29T19:48:06Z",
       "langs": {
         "Go": 34937634,
         "Vue": 5990143,
@@ -154,7 +160,7 @@
         "python",
         "svg"
       ],
-      "pushed_at": "2026-11-28T11:51:38Z",
+      "pushed_at": "2026-11-29T11:59:49Z",
       "langs": {
         "Python": 28890
       },
@@ -250,7 +256,7 @@
     }
   ],
   "contributions": {
-    "total": 1787,
+    "total": 1795,
     "days": [
       {
         "date": "2025-11-30",
@@ -2440,10 +2446,16 @@
         "date": "2026-11-29",
         "level": 1,
         "id": "contribution-day-component-0-52",
-        "count": 62
+        "count": 69
+      },
+      {
+        "date": "2026-11-30",
+        "level": 1,
+        "id": "contribution-day-component-1-52",
+        "count": 1
       }
     ],
     "max": 314,
-    "active_days": 42
+    "active_days": 43
   }
 }
