@@ -86,7 +86,8 @@ AI 网关的登录、成员与管理前端。
   <summary>更多仓库与小实验</summary>
 
   <ul>
-    <li><a href="https://github.com/daniei-chen/dsh-obsidian-prism">dsh-obsidian-prism</a> · 筹备中</li>
+    <li><a href="https://github.com/daniei-chen/anhui-gongkao-2027">anhui-gongkao-2027</a></li>
+    <li><a href="https://github.com/daniei-chen/dsh-obsidian-prism">dsh-obsidian-prism</a></li>
     <li><a href="https://github.com/daniei-chen/forbidden-city-reconstruction">forbidden-city-reconstruction</a></li>
     <li><a href="https://github.com/daniei-chen/Ink-Dream">Ink-Dream</a></li>
     <li><a href="https://github.com/daniei-chen/ZhiXing">ZhiXing</a></li>
