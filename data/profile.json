@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T21:11:49Z",
+  "generated_at": "2026-12-03T02:24:10Z",
   "user": {
     "login": "daniei-chen",
     "avatar": "https://avatars.githubusercontent.com/u/328942951?v=4",
@@ -9,6 +9,31 @@
     "created_at": "2026-09-14T04:23:32Z"
   },
   "repos": [
+    {
+      "name": "zhihui-gateway",
+      "desc": "面向 WorkBuddy的 AI 网关与管理平台，提供统一入口、平台路由、API 密钥管理、用量统计与运行监控。",
+      "lang": "Python",
+      "stars": 7,
+      "forks": 1,
+      "license": "NOASSERTION",
+      "url": "https://github.com/daniei-chen/zhihui-gateway",
+      "topics": [],
+      "pushed_at": "2026-12-02T08:54:28Z",
+      "langs": {
+        "Python": 11132004,
+        "TypeScript": 1643466,
+        "JavaScript": 1401715,
+        "HTML": 333038,
+        "CSS": 205679,
+        "Shell": 193006,
+        "PowerShell": 151076,
+        "C#": 115011,
+        "Dockerfile": 8259,
+        "Batchfile": 5154
+      },
+      "fork": false,
+      "empty": false
+    },
     {
       "name": "Little-Whale",
       "desc": "视频下载去水印",
@@ -41,31 +66,6 @@
         "HTML": 11161,
         "Shell": 2530,
         "Dockerfile": 1064
-      },
-      "fork": false,
-      "empty": false
-    },
-    {
-      "name": "zhihui-gateway",
-      "desc": "面向 WorkBuddy的 AI 网关与管理平台，提供统一入口、平台路由、API 密钥管理、用量统计与运行监控。",
-      "lang": "Python",
-      "stars": 6,
-      "forks": 1,
-      "license": "NOASSERTION",
-      "url": "https://github.com/daniei-chen/zhihui-gateway",
-      "topics": [],
-      "pushed_at": "2026-11-29T13:29:37Z",
-      "langs": {
-        "Python": 11109586,
-        "TypeScript": 1620653,
-        "JavaScript": 1319413,
-        "HTML": 333038,
-        "CSS": 205679,
-        "Shell": 193006,
-        "PowerShell": 151076,
-        "C#": 115011,
-        "Dockerfile": 8259,
-        "Batchfile": 5154
       },
       "fork": false,
       "empty": false
@@ -125,14 +125,14 @@
       "license": "LGPL-3.0",
       "url": "https://github.com/daniei-chen/zhijing-gateway",
       "topics": [],
-      "pushed_at": "2026-12-01T15:27:40Z",
+      "pushed_at": "2026-12-02T16:34:42Z",
       "langs": {
-        "Go": 34937634,
-        "Vue": 5990143,
-        "TypeScript": 4635651,
-        "Shell": 213272,
-        "PLpgSQL": 126672,
-        "Python": 94721,
+        "Go": 36809249,
+        "Vue": 5954949,
+        "TypeScript": 4635764,
+        "Shell": 218179,
+        "PLpgSQL": 133422,
+        "Python": 116046,
         "JavaScript": 32007,
         "CSS": 30116,
         "Dockerfile": 12077,
@@ -160,7 +160,7 @@
         "python",
         "svg"
       ],
-      "pushed_at": "2026-11-30T13:46:53Z",
+      "pushed_at": "2026-12-01T21:11:58Z",
       "langs": {
         "Python": 28890
       },
@@ -200,12 +200,12 @@
       "license": "GPL-3.0",
       "url": "https://github.com/daniei-chen/dsh-obsidian-prism",
       "topics": [],
-      "pushed_at": "2026-12-01T21:05:20Z",
+      "pushed_at": "2026-12-02T14:28:07Z",
       "langs": {
-        "TypeScript": 29641840,
-        "CSS": 521250,
+        "TypeScript": 29721771,
+        "CSS": 530626,
+        "JavaScript": 367901,
         "Python": 188957,
-        "JavaScript": 113650,
         "Shell": 16937,
         "C": 11763,
         "C++": 6877,
@@ -224,7 +224,7 @@
       "license": null,
       "url": "https://github.com/daniei-chen/anhui-gongkao-2027",
       "topics": [],
-      "pushed_at": "2026-12-01T14:42:18Z",
+      "pushed_at": "2026-12-02T03:53:35Z",
       "langs": {
         "HTML": 1480969,
         "Python": 421795,
@@ -284,7 +284,7 @@
     }
   ],
   "contributions": {
-    "total": 1798,
+    "total": 1825,
     "days": [
       {
         "date": "2025-11-30",
@@ -2487,9 +2487,21 @@
         "level": 1,
         "id": "contribution-day-component-2-52",
         "count": 3
+      },
+      {
+        "date": "2026-12-02",
+        "level": 1,
+        "id": "contribution-day-component-3-52",
+        "count": 25
+      },
+      {
+        "date": "2026-12-03",
+        "level": 1,
+        "id": "contribution-day-component-4-52",
+        "count": 2
       }
     ],
     "max": 314,
-    "active_days": 44
+    "active_days": 46
   }
 }
