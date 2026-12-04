@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-03T02:24:10Z",
+  "generated_at": "2026-12-04T04:21:48Z",
   "user": {
     "login": "daniei-chen",
     "avatar": "https://avatars.githubusercontent.com/u/328942951?v=4",
     "followers": 2,
     "following": 4,
-    "public_repos": 11,
+    "public_repos": 12,
     "created_at": "2026-09-14T04:23:32Z"
   },
   "repos": [
@@ -144,6 +144,30 @@
       "empty": false
     },
     {
+      "name": "dsh-obsidian-prism",
+      "desc": "基于 Obsidian Prism 的 DeepSeek Harness 主题与界面增强，专注原生适配、精致视觉和细腻交互。",
+      "lang": "TypeScript",
+      "stars": 1,
+      "forks": 0,
+      "license": "GPL-3.0",
+      "url": "https://github.com/daniei-chen/dsh-obsidian-prism",
+      "topics": [],
+      "pushed_at": "2026-12-03T11:17:43Z",
+      "langs": {
+        "TypeScript": 29823300,
+        "JavaScript": 969023,
+        "CSS": 534349,
+        "Python": 188957,
+        "Shell": 16937,
+        "C": 11763,
+        "C++": 6877,
+        "HTML": 421,
+        "PLpgSQL": 7
+      },
+      "fork": false,
+      "empty": false
+    },
+    {
       "name": "daniei-chen",
       "desc": "个人主页 · DSH / Flutter / 3D 实验｜README 素材全部自绘，由 GitHub Action 每日自动刷新",
       "lang": "Python",
@@ -160,7 +184,7 @@
         "python",
         "svg"
       ],
-      "pushed_at": "2026-12-01T21:11:58Z",
+      "pushed_at": "2026-12-03T02:24:17Z",
       "langs": {
         "Python": 28890
       },
@@ -192,25 +216,23 @@
       "empty": false
     },
     {
-      "name": "dsh-obsidian-prism",
-      "desc": "基于 Obsidian Prism 的 DeepSeek Harness 主题与界面增强，专注原生适配、精致视觉和细腻交互。",
+      "name": "Xiao-An",
+      "desc": "小岸 (Xiao-An) — 公考这一路，小岸陪着你｜行测速算 · 686百词斩成语 · 思维训练 · 申论安徽三套卷 · 双端原生与液态玻璃官网",
       "lang": "TypeScript",
       "stars": 0,
       "forks": 0,
-      "license": "GPL-3.0",
-      "url": "https://github.com/daniei-chen/dsh-obsidian-prism",
+      "license": null,
+      "url": "https://github.com/daniei-chen/Xiao-An",
       "topics": [],
-      "pushed_at": "2026-12-02T14:28:07Z",
+      "pushed_at": "2026-12-04T03:08:36Z",
       "langs": {
-        "TypeScript": 29721771,
-        "CSS": 530626,
-        "JavaScript": 367901,
-        "Python": 188957,
-        "Shell": 16937,
-        "C": 11763,
-        "C++": 6877,
-        "HTML": 421,
-        "PLpgSQL": 7
+        "TypeScript": 1767352,
+        "JavaScript": 799957,
+        "CSS": 85429,
+        "Java": 32503,
+        "HTML": 31941,
+        "PowerShell": 3458,
+        "Shell": 660
       },
       "fork": false,
       "empty": false
@@ -284,7 +306,7 @@
     }
   ],
   "contributions": {
-    "total": 1825,
+    "total": 1834,
     "days": [
       {
         "date": "2025-11-30",
@@ -2498,10 +2520,16 @@
         "date": "2026-12-03",
         "level": 1,
         "id": "contribution-day-component-4-52",
-        "count": 2
+        "count": 7
+      },
+      {
+        "date": "2026-12-04",
+        "level": 1,
+        "id": "contribution-day-component-5-52",
+        "count": 4
       }
     ],
     "max": 314,
-    "active_days": 46
+    "active_days": 47
   }
 }
