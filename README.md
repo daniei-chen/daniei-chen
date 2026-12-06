@@ -87,6 +87,9 @@ AI 网关的登录、成员与管理前端。
 
   <ul>
     <li><a href="https://github.com/daniei-chen/anhui-gongkao-2027">anhui-gongkao-2027</a></li>
+    <li><a href="https://github.com/daniei-chen/awesome-deepseek-harness-plugins">awesome-deepseek-harness-plugins</a> · fork</li>
+    <li><a href="https://github.com/daniei-chen/awesome-dsh-plugin">awesome-dsh-plugin</a> · fork</li>
+    <li><a href="https://github.com/daniei-chen/awesome-dsh-themes">awesome-dsh-themes</a> · fork</li>
     <li><a href="https://github.com/daniei-chen/dsh-obsidian-prism">dsh-obsidian-prism</a></li>
     <li><a href="https://github.com/daniei-chen/forbidden-city-reconstruction">forbidden-city-reconstruction</a></li>
     <li><a href="https://github.com/daniei-chen/Ink-Dream">Ink-Dream</a></li>
