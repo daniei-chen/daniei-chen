@@ -89,8 +89,14 @@ AI 网关的登录、成员与管理前端。
     <li><a href="https://github.com/daniei-chen/anhui-gongkao-2027">anhui-gongkao-2027</a></li>
     <li><a href="https://github.com/daniei-chen/awesome-deepseek-harness-plugins">awesome-deepseek-harness-plugins</a> · fork</li>
     <li><a href="https://github.com/daniei-chen/awesome-dsh-plugin">awesome-dsh-plugin</a> · fork</li>
+    <li><a href="https://github.com/daniei-chen/awesome-dsh-plugin-1">awesome-dsh-plugin-1</a> · fork</li>
+    <li><a href="https://github.com/daniei-chen/awesome-dsh-plugin-2">awesome-dsh-plugin-2</a> · fork</li>
+    <li><a href="https://github.com/daniei-chen/awesome-dsh-plugins">awesome-dsh-plugins</a> · fork</li>
     <li><a href="https://github.com/daniei-chen/awesome-dsh-themes">awesome-dsh-themes</a> · fork</li>
     <li><a href="https://github.com/daniei-chen/dsh-obsidian-prism">dsh-obsidian-prism</a></li>
+    <li><a href="https://github.com/daniei-chen/dsh-plugin-market">dsh-plugin-market</a> · fork</li>
+    <li><a href="https://github.com/daniei-chen/dsh-plugin-radar">dsh-plugin-radar</a> · fork</li>
+    <li><a href="https://github.com/daniei-chen/dsh-skin-market">dsh-skin-market</a> · fork</li>
     <li><a href="https://github.com/daniei-chen/forbidden-city-reconstruction">forbidden-city-reconstruction</a></li>
     <li><a href="https://github.com/daniei-chen/Ink-Dream">Ink-Dream</a></li>
     <li><a href="https://github.com/daniei-chen/pelican-bike-3d">pelican-bike-3d</a></li>
