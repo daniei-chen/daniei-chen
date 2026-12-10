@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T16:50:24Z",
+  "generated_at": "2026-12-10T18:19:16Z",
   "user": {
     "login": "daniei-chen",
     "avatar": "https://avatars.githubusercontent.com/u/328942951?v=4",
@@ -18,18 +18,48 @@
       "license": "NOASSERTION",
       "url": "https://github.com/daniei-chen/zhihui-gateway",
       "topics": [],
-      "pushed_at": "2026-12-09T16:27:44Z",
+      "pushed_at": "2026-12-10T05:47:22Z",
       "langs": {
-        "Python": 11209424,
+        "Python": 11230533,
         "TypeScript": 1654785,
-        "JavaScript": 1440241,
+        "JavaScript": 1441521,
         "HTML": 333038,
         "CSS": 205679,
-        "Shell": 194005,
+        "Shell": 194934,
         "PowerShell": 165811,
         "C#": 116403,
         "Dockerfile": 8259,
         "Batchfile": 5154
+      },
+      "fork": false,
+      "empty": false
+    },
+    {
+      "name": "ZCode-App",
+      "desc": "ZCode App · 在手机或平板上远程管理 ZCode 桌面任务的 Flutter 客户端｜扫码接入，原生外壳 + WebView 会话",
+      "lang": "Dart",
+      "stars": 7,
+      "forks": 0,
+      "license": "MIT",
+      "url": "https://github.com/daniei-chen/ZCode-App",
+      "topics": [
+        "android",
+        "dart",
+        "flutter",
+        "mobile-client",
+        "qr-code",
+        "remote-control",
+        "webview",
+        "zcode"
+      ],
+      "pushed_at": "2026-10-27T11:22:52Z",
+      "langs": {
+        "Dart": 1109869,
+        "Python": 210028,
+        "JavaScript": 55672,
+        "Kotlin": 18813,
+        "Shell": 17061,
+        "PowerShell": 3851
       },
       "fork": false,
       "empty": false
@@ -66,36 +96,6 @@
         "HTML": 11161,
         "Shell": 2530,
         "Dockerfile": 1064
-      },
-      "fork": false,
-      "empty": false
-    },
-    {
-      "name": "ZCode-App",
-      "desc": "ZCode App · 在手机或平板上远程管理 ZCode 桌面任务的 Flutter 客户端｜扫码接入，原生外壳 + WebView 会话",
-      "lang": "Dart",
-      "stars": 6,
-      "forks": 0,
-      "license": "MIT",
-      "url": "https://github.com/daniei-chen/ZCode-App",
-      "topics": [
-        "android",
-        "dart",
-        "flutter",
-        "mobile-client",
-        "qr-code",
-        "remote-control",
-        "webview",
-        "zcode"
-      ],
-      "pushed_at": "2026-10-27T11:22:52Z",
-      "langs": {
-        "Dart": 1109869,
-        "Python": 210028,
-        "JavaScript": 55672,
-        "Kotlin": 18813,
-        "Shell": 17061,
-        "PowerShell": 3851
       },
       "fork": false,
       "empty": false
@@ -177,14 +177,14 @@
       "license": null,
       "url": "https://github.com/daniei-chen/Xiao-An",
       "topics": [],
-      "pushed_at": "2026-12-09T02:48:51Z",
+      "pushed_at": "2026-12-10T16:18:23Z",
       "langs": {
-        "TypeScript": 20120575,
-        "JavaScript": 13998612,
-        "CSS": 139427,
-        "Python": 77650,
-        "HTML": 59042,
-        "Java": 33740,
+        "TypeScript": 23717083,
+        "JavaScript": 14857821,
+        "CSS": 139763,
+        "Python": 85436,
+        "HTML": 59068,
+        "Java": 54012,
         "Shell": 27001,
         "PowerShell": 3458
       },
@@ -208,7 +208,7 @@
         "python",
         "svg"
       ],
-      "pushed_at": "2026-12-08T14:31:22Z",
+      "pushed_at": "2026-12-09T16:50:40Z",
       "langs": {
         "Python": 28890
       },
@@ -484,7 +484,7 @@
     }
   ],
   "contributions": {
-    "total": 2002,
+    "total": 2027,
     "days": [
       {
         "date": "2025-12-07",
@@ -2693,9 +2693,15 @@
         "level": 1,
         "id": "contribution-day-component-3-52",
         "count": 10
+      },
+      {
+        "date": "2026-12-10",
+        "level": 1,
+        "id": "contribution-day-component-4-52",
+        "count": 25
       }
     ],
     "max": 314,
-    "active_days": 52
+    "active_days": 53
   }
 }
