@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T18:19:16Z",
+  "generated_at": "2026-12-11T19:40:12Z",
   "user": {
     "login": "daniei-chen",
     "avatar": "https://avatars.githubusercontent.com/u/328942951?v=4",
@@ -131,11 +131,11 @@
         "prism",
         "theme"
       ],
-      "pushed_at": "2026-12-08T22:38:19Z",
+      "pushed_at": "2026-12-11T08:45:57Z",
       "langs": {
-        "JavaScript": 3829630,
-        "TypeScript": 3573202,
-        "CSS": 144413,
+        "JavaScript": 4501958,
+        "TypeScript": 4280867,
+        "CSS": 167603,
         "PowerShell": 8387
       },
       "fork": false,
@@ -177,14 +177,14 @@
       "license": null,
       "url": "https://github.com/daniei-chen/Xiao-An",
       "topics": [],
-      "pushed_at": "2026-12-10T16:18:23Z",
+      "pushed_at": "2026-12-11T16:02:41Z",
       "langs": {
-        "TypeScript": 23717083,
-        "JavaScript": 14857821,
-        "CSS": 139763,
+        "TypeScript": 25006630,
+        "JavaScript": 15811931,
+        "CSS": 162002,
         "Python": 85436,
+        "Java": 71500,
         "HTML": 59068,
-        "Java": 54012,
         "Shell": 27001,
         "PowerShell": 3458
       },
@@ -208,7 +208,7 @@
         "python",
         "svg"
       ],
-      "pushed_at": "2026-12-09T16:50:40Z",
+      "pushed_at": "2026-12-10T18:19:30Z",
       "langs": {
         "Python": 28890
       },
@@ -484,7 +484,7 @@
     }
   ],
   "contributions": {
-    "total": 2027,
+    "total": 2058,
     "days": [
       {
         "date": "2025-12-07",
@@ -2699,9 +2699,15 @@
         "level": 1,
         "id": "contribution-day-component-4-52",
         "count": 25
+      },
+      {
+        "date": "2026-12-11",
+        "level": 1,
+        "id": "contribution-day-component-5-52",
+        "count": 31
       }
     ],
     "max": 314,
-    "active_days": 53
+    "active_days": 54
   }
 }
