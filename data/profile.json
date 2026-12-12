@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T19:40:12Z",
+  "generated_at": "2026-12-12T18:19:34Z",
   "user": {
     "login": "daniei-chen",
     "avatar": "https://avatars.githubusercontent.com/u/328942951?v=4",
@@ -18,15 +18,15 @@
       "license": "NOASSERTION",
       "url": "https://github.com/daniei-chen/zhihui-gateway",
       "topics": [],
-      "pushed_at": "2026-12-10T05:47:22Z",
+      "pushed_at": "2026-12-12T17:14:07Z",
       "langs": {
-        "Python": 11230533,
+        "Python": 11243683,
         "TypeScript": 1654785,
         "JavaScript": 1441521,
         "HTML": 333038,
         "CSS": 205679,
         "Shell": 194934,
-        "PowerShell": 165811,
+        "PowerShell": 166203,
         "C#": 116403,
         "Dockerfile": 8259,
         "Batchfile": 5154
@@ -119,7 +119,7 @@
     {
       "name": "dsh-obsidian-prism",
       "desc": "基于 Obsidian Prism 的 DeepSeek Harness 主题与界面增强，专注原生适配、精致视觉和细腻交互。",
-      "lang": "JavaScript",
+      "lang": "TypeScript",
       "stars": 2,
       "forks": 0,
       "license": "GPL-3.0",
@@ -131,11 +131,11 @@
         "prism",
         "theme"
       ],
-      "pushed_at": "2026-12-11T08:45:57Z",
+      "pushed_at": "2026-12-12T17:01:01Z",
       "langs": {
-        "JavaScript": 4501958,
-        "TypeScript": 4280867,
-        "CSS": 167603,
+        "TypeScript": 5338662,
+        "JavaScript": 4922613,
+        "CSS": 169396,
         "PowerShell": 8387
       },
       "fork": false,
@@ -177,14 +177,14 @@
       "license": null,
       "url": "https://github.com/daniei-chen/Xiao-An",
       "topics": [],
-      "pushed_at": "2026-12-11T16:02:41Z",
+      "pushed_at": "2026-12-12T16:30:12Z",
       "langs": {
-        "TypeScript": 25006630,
-        "JavaScript": 15811931,
-        "CSS": 162002,
+        "TypeScript": 26283617,
+        "JavaScript": 16787444,
+        "CSS": 170140,
+        "Java": 86473,
         "Python": 85436,
-        "Java": 71500,
-        "HTML": 59068,
+        "HTML": 63585,
         "Shell": 27001,
         "PowerShell": 3458
       },
@@ -208,7 +208,7 @@
         "python",
         "svg"
       ],
-      "pushed_at": "2026-12-10T18:19:30Z",
+      "pushed_at": "2026-12-11T19:40:23Z",
       "langs": {
         "Python": 28890
       },
@@ -484,7 +484,7 @@
     }
   ],
   "contributions": {
-    "total": 2058,
+    "total": 2075,
     "days": [
       {
         "date": "2025-12-07",
@@ -2705,9 +2705,15 @@
         "level": 1,
         "id": "contribution-day-component-5-52",
         "count": 31
+      },
+      {
+        "date": "2026-12-12",
+        "level": 1,
+        "id": "contribution-day-component-6-52",
+        "count": 17
       }
     ],
     "max": 314,
-    "active_days": 54
+    "active_days": 55
   }
 }
