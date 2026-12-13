@@ -98,6 +98,8 @@ AI 网关的登录、成员与管理前端。
     <li><a href="https://github.com/daniei-chen/dsh-plugin-radar">dsh-plugin-radar</a> · fork</li>
     <li><a href="https://github.com/daniei-chen/dsh-skin-market">dsh-skin-market</a> · fork</li>
     <li><a href="https://github.com/daniei-chen/forbidden-city-reconstruction">forbidden-city-reconstruction</a></li>
+    <li><a href="https://github.com/daniei-chen/gongkao">gongkao</a></li>
+    <li><a href="https://github.com/daniei-chen/gongkao-tiku">gongkao-tiku</a></li>
     <li><a href="https://github.com/daniei-chen/Ink-Dream">Ink-Dream</a></li>
     <li><a href="https://github.com/daniei-chen/pelican-bike-3d">pelican-bike-3d</a></li>
     <li><a href="https://github.com/daniei-chen/Xiao-An">Xiao-An</a></li>
