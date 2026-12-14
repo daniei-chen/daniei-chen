@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T17:50:59Z",
+  "generated_at": "2026-12-14T19:24:04Z",
   "user": {
     "login": "daniei-chen",
     "avatar": "https://avatars.githubusercontent.com/u/328942951?v=4",
@@ -131,11 +131,11 @@
         "prism",
         "theme"
       ],
-      "pushed_at": "2026-12-13T16:47:52Z",
+      "pushed_at": "2026-12-14T12:32:13Z",
       "langs": {
-        "TypeScript": 5645487,
-        "JavaScript": 4972560,
-        "CSS": 175192,
+        "TypeScript": 6064447,
+        "JavaScript": 5119550,
+        "CSS": 185804,
         "PowerShell": 8387
       },
       "fork": false,
@@ -150,7 +150,7 @@
       "license": "LGPL-3.0",
       "url": "https://github.com/daniei-chen/zhijing-gateway",
       "topics": [],
-      "pushed_at": "2026-12-07T17:25:36Z",
+      "pushed_at": "2026-12-13T19:49:01Z",
       "langs": {
         "Go": 37033734,
         "Vue": 5954949,
@@ -164,6 +164,30 @@
         "Makefile": 4603,
         "HTML": 379,
         "Go Template": 174
+      },
+      "fork": false,
+      "empty": false
+    },
+    {
+      "name": "daniei-chen",
+      "desc": "个人主页 · DSH / Flutter / 3D 实验｜README 素材全部自绘，由 GitHub Action 每日自动刷新",
+      "lang": "Python",
+      "stars": 1,
+      "forks": 0,
+      "license": null,
+      "url": "https://github.com/daniei-chen/daniei-chen",
+      "topics": [
+        "deepseek-harness",
+        "dsh",
+        "github-actions",
+        "github-profile",
+        "profile-readme",
+        "python",
+        "svg"
+      ],
+      "pushed_at": "2026-12-13T17:51:11Z",
+      "langs": {
+        "Python": 28890
       },
       "fork": false,
       "empty": false
@@ -187,30 +211,6 @@
         "HTML": 63585,
         "Shell": 27001,
         "PowerShell": 3458
-      },
-      "fork": false,
-      "empty": false
-    },
-    {
-      "name": "daniei-chen",
-      "desc": "个人主页 · DSH / Flutter / 3D 实验｜README 素材全部自绘，由 GitHub Action 每日自动刷新",
-      "lang": "Python",
-      "stars": 1,
-      "forks": 0,
-      "license": null,
-      "url": "https://github.com/daniei-chen/daniei-chen",
-      "topics": [
-        "deepseek-harness",
-        "dsh",
-        "github-actions",
-        "github-profile",
-        "profile-readme",
-        "python",
-        "svg"
-      ],
-      "pushed_at": "2026-12-12T18:19:47Z",
-      "langs": {
-        "Python": 28890
       },
       "fork": false,
       "empty": false
@@ -242,15 +242,16 @@
     {
       "name": "gongkao-tiku",
       "desc": "公考题库",
-      "lang": "Python",
+      "lang": "HTML",
       "stars": 0,
       "forks": 0,
       "license": null,
       "url": "https://github.com/daniei-chen/gongkao-tiku",
       "topics": [],
-      "pushed_at": "2026-12-13T16:43:38Z",
+      "pushed_at": "2026-12-14T05:36:45Z",
       "langs": {
-        "Python": 21695,
+        "HTML": 1705349,
+        "Python": 60327,
         "JavaScript": 2377
       },
       "fork": false,
@@ -265,7 +266,7 @@
       "license": null,
       "url": "https://github.com/daniei-chen/gongkao",
       "topics": [],
-      "pushed_at": "2026-12-13T15:40:38Z",
+      "pushed_at": "2026-12-13T23:38:15Z",
       "langs": {
         "Python": 115462,
         "HTML": 63476,
@@ -519,7 +520,7 @@
     }
   ],
   "contributions": {
-    "total": 2096,
+    "total": 2138,
     "days": [
       {
         "date": "2025-12-14",
@@ -2710,9 +2711,15 @@
         "level": 1,
         "id": "contribution-day-component-0-52",
         "count": 21
+      },
+      {
+        "date": "2026-12-14",
+        "level": 1,
+        "id": "contribution-day-component-1-52",
+        "count": 42
       }
     ],
     "max": 314,
-    "active_days": 56
+    "active_days": 57
   }
 }
