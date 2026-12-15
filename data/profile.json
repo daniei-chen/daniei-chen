@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T19:24:04Z",
+  "generated_at": "2026-12-15T23:12:56Z",
   "user": {
     "login": "daniei-chen",
     "avatar": "https://avatars.githubusercontent.com/u/328942951?v=4",
@@ -101,6 +101,31 @@
       "empty": false
     },
     {
+      "name": "dsh-obsidian-prism",
+      "desc": "基于 Obsidian Prism 的 DeepSeek Harness 主题与界面增强，专注原生适配、精致视觉和细腻交互。",
+      "lang": "TypeScript",
+      "stars": 3,
+      "forks": 0,
+      "license": "GPL-3.0",
+      "url": "https://github.com/daniei-chen/dsh-obsidian-prism",
+      "topics": [
+        "deepseek-harness",
+        "dsh-plugin",
+        "dsh-theme",
+        "prism",
+        "theme"
+      ],
+      "pushed_at": "2026-12-15T10:09:07Z",
+      "langs": {
+        "TypeScript": 6325699,
+        "JavaScript": 5193052,
+        "CSS": 188383,
+        "PowerShell": 8387
+      },
+      "fork": false,
+      "empty": false
+    },
+    {
       "name": "forbidden-city-reconstruction",
       "desc": "以公开测绘资料、地图轮廓和实景影像为依据，持续复原北京紫禁城的可编辑 Blender 三维模型、建筑细节与沉浸式漫游",
       "lang": "Python",
@@ -112,31 +137,6 @@
       "pushed_at": "2026-11-28T09:10:32Z",
       "langs": {
         "Python": 1049586
-      },
-      "fork": false,
-      "empty": false
-    },
-    {
-      "name": "dsh-obsidian-prism",
-      "desc": "基于 Obsidian Prism 的 DeepSeek Harness 主题与界面增强，专注原生适配、精致视觉和细腻交互。",
-      "lang": "TypeScript",
-      "stars": 2,
-      "forks": 0,
-      "license": "GPL-3.0",
-      "url": "https://github.com/daniei-chen/dsh-obsidian-prism",
-      "topics": [
-        "deepseek-harness",
-        "dsh-plugin",
-        "dsh-theme",
-        "prism",
-        "theme"
-      ],
-      "pushed_at": "2026-12-14T12:32:13Z",
-      "langs": {
-        "TypeScript": 6064447,
-        "JavaScript": 5119550,
-        "CSS": 185804,
-        "PowerShell": 8387
       },
       "fork": false,
       "empty": false
@@ -185,7 +185,7 @@
         "python",
         "svg"
       ],
-      "pushed_at": "2026-12-13T17:51:11Z",
+      "pushed_at": "2026-12-14T19:24:16Z",
       "langs": {
         "Python": 28890
       },
@@ -244,14 +244,14 @@
       "desc": "公考题库",
       "lang": "HTML",
       "stars": 0,
-      "forks": 0,
+      "forks": 1,
       "license": null,
       "url": "https://github.com/daniei-chen/gongkao-tiku",
       "topics": [],
-      "pushed_at": "2026-12-14T05:36:45Z",
+      "pushed_at": "2026-12-15T01:39:11Z",
       "langs": {
         "HTML": 1705349,
-        "Python": 60327,
+        "Python": 66653,
         "JavaScript": 2377
       },
       "fork": false,
@@ -520,7 +520,7 @@
     }
   ],
   "contributions": {
-    "total": 2138,
+    "total": 2150,
     "days": [
       {
         "date": "2025-12-14",
@@ -2717,9 +2717,15 @@
         "level": 1,
         "id": "contribution-day-component-1-52",
         "count": 42
+      },
+      {
+        "date": "2026-12-15",
+        "level": 1,
+        "id": "contribution-day-component-2-52",
+        "count": 12
       }
     ],
     "max": 314,
-    "active_days": 57
+    "active_days": 58
   }
 }
