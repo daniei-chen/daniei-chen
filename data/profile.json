@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-20T09:26:33Z",
+  "generated_at": "2026-12-21T10:40:45Z",
   "user": {
     "login": "daniei-chen",
     "avatar": "https://avatars.githubusercontent.com/u/328942951?v=4",
     "followers": 2,
     "following": 4,
-    "public_repos": 24,
+    "public_repos": 25,
     "created_at": "2026-09-14T04:23:32Z"
   },
   "repos": [
@@ -104,7 +104,7 @@
       "name": "dsh-obsidian-prism",
       "desc": "基于 Obsidian Prism 的 DeepSeek Harness 主题与界面增强，专注原生适配、精致视觉和细腻交互。",
       "lang": "TypeScript",
-      "stars": 3,
+      "stars": 4,
       "forks": 0,
       "license": "GPL-3.0",
       "url": "https://github.com/daniei-chen/dsh-obsidian-prism",
@@ -185,7 +185,7 @@
         "python",
         "svg"
       ],
-      "pushed_at": "2026-12-19T09:17:26Z",
+      "pushed_at": "2026-12-20T09:26:47Z",
       "langs": {
         "Python": 28890
       },
@@ -235,6 +235,25 @@
       "pushed_at": "2026-10-23T08:48:24Z",
       "langs": {
         "JavaScript": 88415
+      },
+      "fork": false,
+      "empty": false
+    },
+    {
+      "name": "xiaoman-pet",
+      "desc": "小满冬日小熊 Codex 桌宠、动图表情和视线跟随工具",
+      "lang": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "license": null,
+      "url": "https://github.com/daniei-chen/xiaoman-pet",
+      "topics": [],
+      "pushed_at": "2026-12-21T01:21:12Z",
+      "langs": {
+        "HTML": 30201684,
+        "C#": 41429,
+        "JavaScript": 27688,
+        "PowerShell": 1333
       },
       "fork": false,
       "empty": false
@@ -520,7 +539,7 @@
     }
   ],
   "contributions": {
-    "total": 2151,
+    "total": 2154,
     "days": [
       {
         "date": "2025-12-21",
@@ -2711,9 +2730,15 @@
         "level": 0,
         "id": "contribution-day-component-0-52",
         "count": 0
+      },
+      {
+        "date": "2026-12-21",
+        "level": 1,
+        "id": "contribution-day-component-1-52",
+        "count": 3
       }
     ],
     "max": 314,
-    "active_days": 59
+    "active_days": 60
   }
 }
