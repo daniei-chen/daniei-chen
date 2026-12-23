@@ -87,6 +87,7 @@ AI 网关的登录、成员与管理前端。
 
   <ul>
     <li><a href="https://github.com/daniei-chen/anhui-gongkao-2027">anhui-gongkao-2027</a></li>
+    <li><a href="https://github.com/daniei-chen/anhui-kaogong-site">anhui-kaogong-site</a></li>
     <li><a href="https://github.com/daniei-chen/awesome-deepseek-harness-plugins">awesome-deepseek-harness-plugins</a> · fork</li>
     <li><a href="https://github.com/daniei-chen/awesome-dsh-plugin">awesome-dsh-plugin</a> · fork</li>
     <li><a href="https://github.com/daniei-chen/awesome-dsh-plugin-1">awesome-dsh-plugin-1</a> · fork</li>

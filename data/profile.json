@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-22T10:18:27Z",
+  "generated_at": "2026-12-23T10:09:18Z",
   "user": {
     "login": "daniei-chen",
     "avatar": "https://avatars.githubusercontent.com/u/328942951?v=4",
     "followers": 2,
     "following": 4,
-    "public_repos": 25,
+    "public_repos": 26,
     "created_at": "2026-09-14T04:23:32Z"
   },
   "repos": [
@@ -185,7 +185,7 @@
         "python",
         "svg"
       ],
-      "pushed_at": "2026-12-21T10:41:06Z",
+      "pushed_at": "2026-12-22T10:18:41Z",
       "langs": {
         "Python": 28890
       },
@@ -235,6 +235,24 @@
       "pushed_at": "2026-10-23T08:48:24Z",
       "langs": {
         "JavaScript": 88415
+      },
+      "fork": false,
+      "empty": false
+    },
+    {
+      "name": "anhui-kaogong-site",
+      "desc": "安徽公考备考（anhui.kaogong.art）— 考情分析 × 42章精编讲义 × 335条避坑 × 2024–2026 安徽选岗决策台 × 计划打卡（含 7 卷 V3 Markdown 教材源码）",
+      "lang": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "license": null,
+      "url": "https://github.com/daniei-chen/anhui-kaogong-site",
+      "topics": [],
+      "pushed_at": "2026-12-23T07:42:53Z",
+      "langs": {
+        "JavaScript": 423355,
+        "CSS": 160753,
+        "HTML": 12273
       },
       "fork": false,
       "empty": false
@@ -539,7 +557,7 @@
     }
   ],
   "contributions": {
-    "total": 2154,
+    "total": 2156,
     "days": [
       {
         "date": "2025-12-21",
@@ -2742,9 +2760,15 @@
         "level": 0,
         "id": "contribution-day-component-2-52",
         "count": 0
+      },
+      {
+        "date": "2026-12-23",
+        "level": 1,
+        "id": "contribution-day-component-3-52",
+        "count": 2
       }
     ],
     "max": 314,
-    "active_days": 60
+    "active_days": 61
   }
 }
