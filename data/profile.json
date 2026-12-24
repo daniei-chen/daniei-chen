@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T10:09:18Z",
+  "generated_at": "2026-12-24T10:27:42Z",
   "user": {
     "login": "daniei-chen",
     "avatar": "https://avatars.githubusercontent.com/u/328942951?v=4",
@@ -185,9 +185,27 @@
         "python",
         "svg"
       ],
-      "pushed_at": "2026-12-22T10:18:41Z",
+      "pushed_at": "2026-12-23T10:09:39Z",
       "langs": {
         "Python": 28890
+      },
+      "fork": false,
+      "empty": false
+    },
+    {
+      "name": "gongkao-tiku",
+      "desc": "公考题库",
+      "lang": "HTML",
+      "stars": 1,
+      "forks": 1,
+      "license": null,
+      "url": "https://github.com/daniei-chen/gongkao-tiku",
+      "topics": [],
+      "pushed_at": "2026-12-15T01:39:11Z",
+      "langs": {
+        "HTML": 1705349,
+        "Python": 66653,
+        "JavaScript": 2377
       },
       "fork": false,
       "empty": false
@@ -242,17 +260,17 @@
     {
       "name": "anhui-kaogong-site",
       "desc": "安徽公考备考（anhui.kaogong.art）— 考情分析 × 42章精编讲义 × 335条避坑 × 2024–2026 安徽选岗决策台 × 计划打卡（含 7 卷 V3 Markdown 教材源码）",
-      "lang": "JavaScript",
+      "lang": "HTML",
       "stars": 0,
       "forks": 0,
       "license": null,
       "url": "https://github.com/daniei-chen/anhui-kaogong-site",
       "topics": [],
-      "pushed_at": "2026-12-23T07:42:53Z",
+      "pushed_at": "2026-12-24T03:46:44Z",
       "langs": {
-        "JavaScript": 423355,
-        "CSS": 160753,
-        "HTML": 12273
+        "HTML": 1285312,
+        "JavaScript": 625613,
+        "CSS": 184036
       },
       "fork": false,
       "empty": false
@@ -272,24 +290,6 @@
         "C#": 41429,
         "JavaScript": 27688,
         "PowerShell": 1333
-      },
-      "fork": false,
-      "empty": false
-    },
-    {
-      "name": "gongkao-tiku",
-      "desc": "公考题库",
-      "lang": "HTML",
-      "stars": 0,
-      "forks": 1,
-      "license": null,
-      "url": "https://github.com/daniei-chen/gongkao-tiku",
-      "topics": [],
-      "pushed_at": "2026-12-15T01:39:11Z",
-      "langs": {
-        "HTML": 1705349,
-        "Python": 66653,
-        "JavaScript": 2377
       },
       "fork": false,
       "empty": false
@@ -557,7 +557,7 @@
     }
   ],
   "contributions": {
-    "total": 2156,
+    "total": 2160,
     "days": [
       {
         "date": "2025-12-21",
@@ -2765,10 +2765,16 @@
         "date": "2026-12-23",
         "level": 1,
         "id": "contribution-day-component-3-52",
-        "count": 2
+        "count": 5
+      },
+      {
+        "date": "2026-12-24",
+        "level": 1,
+        "id": "contribution-day-component-4-52",
+        "count": 1
       }
     ],
     "max": 314,
-    "active_days": 61
+    "active_days": 62
   }
 }
