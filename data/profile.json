@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T10:27:42Z",
+  "generated_at": "2026-12-25T10:39:08Z",
   "user": {
     "login": "daniei-chen",
     "avatar": "https://avatars.githubusercontent.com/u/328942951?v=4",
@@ -18,7 +18,7 @@
       "license": "NOASSERTION",
       "url": "https://github.com/daniei-chen/zhihui-gateway",
       "topics": [],
-      "pushed_at": "2026-12-12T17:14:07Z",
+      "pushed_at": "2026-12-24T13:11:33Z",
       "langs": {
         "Python": 11243683,
         "TypeScript": 1654785,
@@ -129,7 +129,7 @@
       "name": "forbidden-city-reconstruction",
       "desc": "以公开测绘资料、地图轮廓和实景影像为依据，持续复原北京紫禁城的可编辑 Blender 三维模型、建筑细节与沉浸式漫游",
       "lang": "Python",
-      "stars": 3,
+      "stars": 4,
       "forks": 1,
       "license": null,
       "url": "https://github.com/daniei-chen/forbidden-city-reconstruction",
@@ -185,7 +185,7 @@
         "python",
         "svg"
       ],
-      "pushed_at": "2026-12-23T10:09:39Z",
+      "pushed_at": "2026-12-24T10:27:54Z",
       "langs": {
         "Python": 28890
       },
@@ -197,7 +197,7 @@
       "desc": "公考题库",
       "lang": "HTML",
       "stars": 1,
-      "forks": 1,
+      "forks": 2,
       "license": null,
       "url": "https://github.com/daniei-chen/gongkao-tiku",
       "topics": [],
@@ -2772,6 +2772,12 @@
         "level": 1,
         "id": "contribution-day-component-4-52",
         "count": 1
+      },
+      {
+        "date": "2026-12-25",
+        "level": 0,
+        "id": "contribution-day-component-5-52",
+        "count": 0
       }
     ],
     "max": 314,
