@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-27T10:21:49Z",
+  "generated_at": "2026-12-28T11:37:35Z",
   "user": {
     "login": "daniei-chen",
     "avatar": "https://avatars.githubusercontent.com/u/328942951?v=4",
     "followers": 2,
     "following": 4,
-    "public_repos": 28,
+    "public_repos": 29,
     "created_at": "2026-09-14T04:23:32Z"
   },
   "repos": [
@@ -142,24 +142,6 @@
       "empty": false
     },
     {
-      "name": "gongkao-tiku",
-      "desc": "公考题库",
-      "lang": "HTML",
-      "stars": 1,
-      "forks": 2,
-      "license": null,
-      "url": "https://github.com/daniei-chen/gongkao-tiku",
-      "topics": [],
-      "pushed_at": "2026-12-15T01:39:11Z",
-      "langs": {
-        "HTML": 1705349,
-        "Python": 66653,
-        "JavaScript": 2377
-      },
-      "fork": false,
-      "empty": false
-    },
-    {
       "name": "zhijing-gateway",
       "desc": "智境（ZHIJING）是面向 Codex 与高阶 AI 编码场景打造的专业智能网关平台，致力于让先进的人工智能能力，以更简洁、更可靠、更可控的方式融入开发者工作流。",
       "lang": "Go",
@@ -168,7 +150,7 @@
       "license": "LGPL-3.0",
       "url": "https://github.com/daniei-chen/zhijing-gateway",
       "topics": [],
-      "pushed_at": "2026-12-13T19:49:01Z",
+      "pushed_at": "2026-12-27T19:46:47Z",
       "langs": {
         "Go": 37033734,
         "Vue": 5954949,
@@ -182,6 +164,24 @@
         "Makefile": 4603,
         "HTML": 379,
         "Go Template": 174
+      },
+      "fork": false,
+      "empty": false
+    },
+    {
+      "name": "gongkao-tiku",
+      "desc": "公考题库",
+      "lang": "HTML",
+      "stars": 1,
+      "forks": 2,
+      "license": null,
+      "url": "https://github.com/daniei-chen/gongkao-tiku",
+      "topics": [],
+      "pushed_at": "2026-12-15T01:39:11Z",
+      "langs": {
+        "HTML": 1705349,
+        "Python": 66653,
+        "JavaScript": 2377
       },
       "fork": false,
       "empty": false
@@ -205,6 +205,48 @@
         "HTML": 63585,
         "Shell": 27001,
         "PowerShell": 3458
+      },
+      "fork": false,
+      "empty": false
+    },
+    {
+      "name": "xiaomi-pc-manager-adaptation",
+      "desc": "非小米笔记本适配小米电脑管家 6.x：机型审查绕过、型号与电量自定义、官方版本追踪、远程控制组件适配与网络异常排查",
+      "lang": "Python",
+      "stars": 0,
+      "forks": 0,
+      "license": null,
+      "url": "https://github.com/daniei-chen/xiaomi-pc-manager-adaptation",
+      "topics": [],
+      "pushed_at": "2026-12-27T10:49:37Z",
+      "langs": {
+        "Python": 12635,
+        "C#": 5045,
+        "Batchfile": 148
+      },
+      "fork": false,
+      "empty": false
+    },
+    {
+      "name": "daniei-chen",
+      "desc": "个人主页 · DSH / Flutter / 3D 实验｜README 素材全部自绘，由 GitHub Action 每日自动刷新",
+      "lang": "Python",
+      "stars": 0,
+      "forks": 0,
+      "license": null,
+      "url": "https://github.com/daniei-chen/daniei-chen",
+      "topics": [
+        "deepseek-harness",
+        "dsh",
+        "github-actions",
+        "github-profile",
+        "profile-readme",
+        "python",
+        "svg"
+      ],
+      "pushed_at": "2026-12-27T10:22:02Z",
+      "langs": {
+        "Python": 28890
       },
       "fork": false,
       "empty": false
@@ -240,30 +282,6 @@
         "JavaScript": 94818
       },
       "fork": true,
-      "empty": false
-    },
-    {
-      "name": "daniei-chen",
-      "desc": "个人主页 · DSH / Flutter / 3D 实验｜README 素材全部自绘，由 GitHub Action 每日自动刷新",
-      "lang": "Python",
-      "stars": 0,
-      "forks": 0,
-      "license": null,
-      "url": "https://github.com/daniei-chen/daniei-chen",
-      "topics": [
-        "deepseek-harness",
-        "dsh",
-        "github-actions",
-        "github-profile",
-        "profile-readme",
-        "python",
-        "svg"
-      ],
-      "pushed_at": "2026-12-26T10:06:00Z",
-      "langs": {
-        "Python": 28890
-      },
-      "fork": false,
       "empty": false
     },
     {
@@ -590,7 +608,7 @@
     }
   ],
   "contributions": {
-    "total": 2213,
+    "total": 2216,
     "days": [
       {
         "date": "2025-12-28",
@@ -2780,7 +2798,13 @@
         "date": "2026-12-27",
         "level": 1,
         "id": "contribution-day-component-0-52",
-        "count": 9
+        "count": 12
+      },
+      {
+        "date": "2026-12-28",
+        "level": 0,
+        "id": "contribution-day-component-1-52",
+        "count": 0
       }
     ],
     "max": 314,

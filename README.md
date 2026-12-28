@@ -107,6 +107,7 @@ AI 网关的登录、成员与管理前端。
     <li><a href="https://github.com/daniei-chen/pelican-bike-3d">pelican-bike-3d</a></li>
     <li><a href="https://github.com/daniei-chen/Xiao-An">Xiao-An</a></li>
     <li><a href="https://github.com/daniei-chen/xiaoman-pet">xiaoman-pet</a></li>
+    <li><a href="https://github.com/daniei-chen/xiaomi-pc-manager-adaptation">xiaomi-pc-manager-adaptation</a></li>
     <li><a href="https://github.com/daniei-chen/ZhiXing">ZhiXing</a></li>
   </ul>
 </details>
