@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T11:37:35Z",
+  "generated_at": "2026-12-29T11:04:52Z",
   "user": {
     "login": "daniei-chen",
     "avatar": "https://avatars.githubusercontent.com/u/328942951?v=4",
@@ -210,19 +210,19 @@
       "empty": false
     },
     {
-      "name": "xiaomi-pc-manager-adaptation",
-      "desc": "非小米笔记本适配小米电脑管家 6.x：机型审查绕过、型号与电量自定义、官方版本追踪、远程控制组件适配与网络异常排查",
-      "lang": "Python",
-      "stars": 0,
+      "name": "anhui-gongkao-2027",
+      "desc": "2027 安徽省考个人备考库，汇总行测与申论真题、限时训练、错题复盘、申论改稿和周计划，用于跨设备学习与 AI 辅助复习。",
+      "lang": "HTML",
+      "stars": 1,
       "forks": 0,
       "license": null,
-      "url": "https://github.com/daniei-chen/xiaomi-pc-manager-adaptation",
+      "url": "https://github.com/daniei-chen/anhui-gongkao-2027",
       "topics": [],
-      "pushed_at": "2026-12-27T10:49:37Z",
+      "pushed_at": "2026-12-02T03:53:35Z",
       "langs": {
-        "Python": 12635,
-        "C#": 5045,
-        "Batchfile": 148
+        "HTML": 1480969,
+        "Python": 421795,
+        "JavaScript": 51570
       },
       "fork": false,
       "empty": false
@@ -244,9 +244,27 @@
         "python",
         "svg"
       ],
-      "pushed_at": "2026-12-27T10:22:02Z",
+      "pushed_at": "2026-12-28T11:37:49Z",
       "langs": {
         "Python": 28890
+      },
+      "fork": false,
+      "empty": false
+    },
+    {
+      "name": "xiaomi-pc-manager-adaptation",
+      "desc": "非小米笔记本适配小米电脑管家 6.x：机型审查绕过、型号与电量自定义、官方版本追踪、远程控制组件适配与网络异常排查",
+      "lang": "Python",
+      "stars": 0,
+      "forks": 0,
+      "license": null,
+      "url": "https://github.com/daniei-chen/xiaomi-pc-manager-adaptation",
+      "topics": [],
+      "pushed_at": "2026-12-27T10:49:37Z",
+      "langs": {
+        "Python": 12635,
+        "C#": 5045,
+        "Batchfile": 148
       },
       "fork": false,
       "empty": false
@@ -495,24 +513,6 @@
       "langs": {
         "HTML": 798947,
         "JavaScript": 263588
-      },
-      "fork": false,
-      "empty": false
-    },
-    {
-      "name": "anhui-gongkao-2027",
-      "desc": "2027 安徽省考个人备考库，汇总行测与申论真题、限时训练、错题复盘、申论改稿和周计划，用于跨设备学习与 AI 辅助复习。",
-      "lang": "HTML",
-      "stars": 0,
-      "forks": 0,
-      "license": null,
-      "url": "https://github.com/daniei-chen/anhui-gongkao-2027",
-      "topics": [],
-      "pushed_at": "2026-12-02T03:53:35Z",
-      "langs": {
-        "HTML": 1480969,
-        "Python": 421795,
-        "JavaScript": 51570
       },
       "fork": false,
       "empty": false
@@ -2804,6 +2804,12 @@
         "date": "2026-12-28",
         "level": 0,
         "id": "contribution-day-component-1-52",
+        "count": 0
+      },
+      {
+        "date": "2026-12-29",
+        "level": 0,
+        "id": "contribution-day-component-2-52",
         "count": 0
       }
     ],
